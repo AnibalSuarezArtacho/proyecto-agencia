@@ -14,5 +14,5 @@ description: Cuenta de servicio de ProFTPD
 userPassword: $HASH
 LDIF
 umask 077
-echo "$PASS" > /root/proftpd-ldap.pass
+printf %s "$PASS" > /root/proftpd-ldap.pass
 echo "Cuenta creada; contraseña guardada en /root/proftpd-ldap.pass"
