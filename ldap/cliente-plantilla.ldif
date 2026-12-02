@@ -1,0 +1,11 @@
+dn: uid=NOMBRE,ou=clientes,dc=agenciasuarez,dc=lan
+objectClass: inetOrgPerson
+objectClass: posixAccount
+cn: NOMBRE
+sn: NOMBRE
+uid: NOMBRE
+uidNumber: UIDNUM
+gidNumber: 5000
+homeDirectory: /srv/hosting/NOMBRE
+loginShell: /usr/sbin/nologin
+userPassword: HASH
