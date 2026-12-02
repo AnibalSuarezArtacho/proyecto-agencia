@@ -1,6 +1,6 @@
 $TTL 3600
 @   IN SOA ns1.agenciasuarez.lan. admin.agenciasuarez.lan. (
-        2026120201  ; serial
+        2026120202  ; serial
         3600        ; refresh
         900         ; retry
         604800      ; expire
@@ -10,3 +10,4 @@ ns1 IN A 192.168.77.10
 srv IN A 192.168.77.10
 ftp IN CNAME srv
 www IN CNAME srv
+prueba IN CNAME srv
