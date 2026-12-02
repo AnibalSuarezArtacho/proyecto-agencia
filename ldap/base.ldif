@@ -1,0 +1,16 @@
+dn: ou=clientes,dc=agenciasuarez,dc=lan
+objectClass: organizationalUnit
+ou: clientes
+
+dn: ou=grupos,dc=agenciasuarez,dc=lan
+objectClass: organizationalUnit
+ou: grupos
+
+dn: ou=servicios,dc=agenciasuarez,dc=lan
+objectClass: organizationalUnit
+ou: servicios
+
+dn: cn=clientes,ou=grupos,dc=agenciasuarez,dc=lan
+objectClass: posixGroup
+cn: clientes
+gidNumber: 5000
