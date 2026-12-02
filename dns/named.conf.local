@@ -1,0 +1,11 @@
+zone "agenciasuarez.lan" {
+    type primary;
+    file "/etc/bind/db.agenciasuarez.lan";
+    allow-transfer { none; };
+};
+
+zone "77.168.192.in-addr.arpa" {
+    type primary;
+    file "/etc/bind/db.192.168.77";
+    allow-transfer { none; };
+};

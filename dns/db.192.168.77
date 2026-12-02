@@ -1,0 +1,9 @@
+$TTL 3600
+@   IN SOA ns1.agenciasuarez.lan. admin.agenciasuarez.lan. (
+        2026120201  ; serial
+        3600        ; refresh
+        900         ; retry
+        604800      ; expire
+        300 )       ; negative cache TTL
+    IN NS ns1.agenciasuarez.lan.
+10  IN PTR srv.agenciasuarez.lan.
