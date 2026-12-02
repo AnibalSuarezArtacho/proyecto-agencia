@@ -1,0 +1,2 @@
+# Plantilla. El fichero real, /etc/proftpd/ldap-bind.conf, lleva la contraseña y NO está en el repositorio.
+LDAPBindDN "cn=proftpd,ou=servicios,dc=agenciasuarez,dc=lan" "CONTRASENA"
